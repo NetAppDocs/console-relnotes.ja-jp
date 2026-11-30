@@ -699,4 +699,11 @@
   <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">ページを離れた後も、ボリュームの作成は継続されます。作成に失敗した場合、その失敗はTrackerに表示されます。</block>
   <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
   <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">2026年11月27日</block>
+  <block id="76e7114bbd4bbbfa4dcbb7eb3c070297" category="doc">Google Cloudデータ境界のサポート</block>
+  <block id="a3306500236d8c4b87be6f2ae7785cf8" category="paragraph">Assured Workloadsコントロールパッケージによって管理されるGoogle CloudプロジェクトにCloud Volumes ONTAPをデプロイできるようになりました。これにより、Cloud Volumes ONTAPワークロードは、組織が他のGoogle Cloudワークロードに適用しているのと同じデータ所在地およびアクセス制御の範囲内で動作します。</block>
+  <block id="34c4b27807bf06ad195899472dcd9dea" category="paragraph">Cloud Volumes ONTAPは現在、EUデータ境界制御パッケージをサポートしています。</block>
+  <block id="3cceaca2968cc6e89cf5ca127089fa5c" category="paragraph">データ境界のサポートによって、新しいCloud Volumes ONTAPライセンスや機能の料金が発生することはありません。Cloud Volumes ONTAPのライセンス料金およびGoogle Cloudインフラストラクチャ料金は引き続き適用されます。Googleは、Assured Workloadsのライセンスおよびサポート条件を別途管理しています。</block>
+  <block id="1de74b7685e7aad23258e625cc681a0d" category="inline-link-macro">Google Cloudデータ境界を使用してCloud Volumes ONTAPを設定する</block>
+  <block id="b6b2402d997efaac3060807bba3af979" category="paragraph">詳細については、<block ref="1f2f33fb24c0e296fb8e52684f3b238e" category="inline-link-macro-rx"></block>を参照してください。</block>
+  <block id="90ceac0af0bf2412e854b9a7e499c868" category="section-title">2026年11月30日</block>
 </blocks>
