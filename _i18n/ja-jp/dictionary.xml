@@ -692,4 +692,11 @@
   <block id="ae836161166cd65fe60409dc6cb172a7" category="paragraph">Google Cloud NetApp Volumesシステムの右側のパネルでは、ボリュームを表示し、NetApp Consoleからシステムにアクセスできます。</block>
   <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">2026年11月26日</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*Azure China North 3リージョンでホストされているボリュームの保護のサポート*：Azure China North 3リージョン（21Vianet）のAzure BlobストレージにONTAPボリュームをバックアップできるようになりました。このサポートは、Cloud Volumes ONTAPシステムとオンプレミスONTAPシステムの両方に適用されます。商用AzureおよびAzure Governmentリージョンに変更はありません。</block>
+  <block id="07c9285469e0d412a015459c6b074028" category="paragraph">これらの改善はボリュームの作成をサポートします。</block>
+  <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">Flex Unifiedストレージプール上にボリュームを作成する</block>
+  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">Volumes Explorerから、Ready Flex Unified ONTAPストレージプールにボリュームを作成できます。これにより、ONTAP CLIやREST APIを使用せずにストレージを設定できます。</block>
+  <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">ファイルアクセスまたはブロックアクセスのいずれかを選択してください。ストレージプールで大容量ボリュームが有効になっている場合、ブロックアクセスは利用できません。</block>
+  <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">ページを離れた後も、ボリュームの作成は継続されます。作成に失敗した場合、その失敗はTrackerに表示されます。</block>
+  <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
+  <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">2026年11月27日</block>
 </blocks>
