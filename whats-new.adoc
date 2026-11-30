@@ -244,7 +244,7 @@ Kubernetesワークロードの保護の詳細については、 https://docs.ne
 ** *ソースボリュームを選択する際の詳細情報*：ボリュームリストに、ボリュームタイプ、ボリュームスタイル、SnapLockタイプ、既存の保護、および保護の健常性が表示されるようになりました。「既存の保護」列は幅が広くなっているので、すべての保護インジケーター（スナップショット、レプリケーション、バックアップ）を確認できます。
 
 
-* *Azure 中国リージョンでホストされているボリュームの保護のサポート*：Azure 中国（21Vianet）の Azure Blob ストレージに ONTAP ボリュームをバックアップできるようになりました。このサポートは、Cloud Volumes ONTAP とオンプレミス ONTAP システムの両方に適用されます。商用 Azure および Azure Government リージョンに変更はありません。
+* *Azure China North 3リージョンでホストされているボリュームの保護のサポート*：Azure China North 3リージョン（21Vianet）のAzure BlobストレージにONTAPボリュームをバックアップできるようになりました。このサポートは、Cloud Volumes ONTAPシステムとオンプレミスONTAPシステムの両方に適用されます。商用AzureおよびAzure Governmentリージョンに変更はありません。
 
 
 ONTAP ボリュームワークロードの保護の詳細については、 https://docs.netapp.com/us-en/data-services-backup-recovery/prev-ontap-protect-overview.html["NetApp Backup and Recoveryを使用したONTAPボリューム保護について説明します"^]を参照してください。
@@ -1430,50 +1430,4 @@ Cloud Volumes ONTAP は、Azure Government Secret および Top Secret リージ
 * https://azure.microsoft.com/en-us/blog/azure-government-top-secret-now-generally-available-for-us-national-security-missions/["米国政府ミッション向けクラウド"^]
 * https://azure.microsoft.com/en-us/explore/global-infrastructure/government/national-security["Azure Government Secret"^]
 * https://azure.microsoft.com/en-us/blog/azure-government-top-secret-now-generally-available-for-us-national-security-missions["Azure Government Top Secret"^]
-
-
-
-
-[[01-september-2026]]
-== 2026年9月1日
-
-
-
-[[storagegrid]]
-=== StorageGRID
-
-
-
-==== StorageGRID 12.1のサポート
-
-StorageGRID 12.1システムをNetApp Consoleから管理できるようになりました。
-
-https://docs.netapp.com/us-en/storage-management-storagegrid/task-administer-storagegrid.html["NetApp Consoleの詳細ビューを使用してStorageGRIDを管理する方法について説明します"]。
-
-
-
-[[31-august-2026]]
-== 2026年8月31日
-
-
-
-[[disaster-recovery]]
-=== ディザスタ リカバリ
-
-
-
-==== 改善されたSnapMirrorスナップショット管理
-
-最新のスナップショットを使用してフェイルオーバーをトリガーできるようになりました。これは、新しいスナップショットを取得しない場合に推奨される方法です。
-
-特定のスナップショットベースラインを選択する場合、SnapMirror転送スナップショットはデフォルトでは非表示になっています。これは、フェイルオーバーの途中で削除される可能性があり、「共通のスナップショットが見つかりません」というエラーが発生し、フェイルオーバー後にワークロードを再保護できなくなるためです。これらのスナップショットは引き続き使用できますが、リスクを承認するための追加の確認プロンプトに回答する必要があります。
-
-詳細については、link:https://docs.netapp.com/us-en/data-services-disaster-recovery/use/failover.html["リモートサイトへのフェイルオーバー"^]を参照してください。
-
-
-
-==== その他の改善点
-
-* テストフェイルオーバーワークフローの回復力を高めるため、軽微な改善が行われました。
-* スクリプトを追加する際の検証エラーが修正されました。
 

@@ -134,16 +134,6 @@
   <block id="c85cd7cc7711f70f8bc51d35495063e2" category="section-title">Oracle Databaseワークロードの強化</block>
   <block id="76665439cf119912213e2021a654bd03" category="inline-link">NetApp Backup and Recovery を使用した Oracle Database ワークロードの保護について学ぶ</block>
   <block id="883ef32320e466646eafa77fe6544695" category="paragraph">Oracle Databaseワークロードの保護の詳細については、<block ref="ceba14b704f10c1caedce91a9e3962ca" category="inline-link-rx"></block>を参照してください。</block>
-  <block id="e10cb273323f88df11fadb5507d738a0" category="doc">改善されたSnapMirrorスナップショット管理</block>
-  <block id="f0503ae9f824deb7b1d7d923eccde6cf" category="paragraph">最新のスナップショットを使用してフェイルオーバーをトリガーできるようになりました。これは、新しいスナップショットを取得しない場合に推奨される方法です。</block>
-  <block id="904ad73a93f80a63956690821d3e7583" category="paragraph">特定のスナップショットベースラインを選択する場合、SnapMirror転送スナップショットはデフォルトでは非表示になっています。これは、フェイルオーバーの途中で削除される可能性があり、「共通のスナップショットが見つかりません」というエラーが発生し、フェイルオーバー後にワークロードを再保護できなくなるためです。これらのスナップショットは引き続き使用できますが、リスクを承認するための追加の確認プロンプトに回答する必要があります。</block>
-  <block id="2652fb9c2d661c6e545a590071ac6a1f" category="inline-link-macro">リモートサイトへのフェイルオーバー</block>
-  <block id="b55121c9a6dfee22377b715103e30d54" category="paragraph">詳細については、<block ref="0659d04a54310aa1f4f7b2818a7e8b7d" category="inline-link-macro-rx"></block>を参照してください。</block>
-  <block id="e2725f83c9b13c105b305f08c1ae5aa3" category="section-title">その他の改善点</block>
-  <block id="c228cd16d1f14f9ba8606b879f59e931" category="list-text">テストフェイルオーバーワークフローの回復力を高めるため、軽微な改善が行われました。</block>
-  <block id="afb89ab075bef1d8e9fa1a1124a73a26" category="list-text">スクリプトを追加する際の検証エラーが修正されました。</block>
-  <block id="91b0db938f6511dad8ea423304795a3a" category="section-title">2026年8月31日</block>
-  <block id="ba08a463d06739f442d7b83ca5021909" category="section-title">2026年9月1日</block>
   <block id="9775ec01b640ec37d790fc80fcd304fa" category="doc">Cloud Volumes ONTAP の Azure Secret および Top Secret リージョンでのサポート（プライベートプレビュー）</block>
   <block id="71220dfc0ef52806d7063323e20a8d01" category="paragraph">Cloud Volumes ONTAP は、Azure Government Secret および Top Secret リージョンへのデプロイをプライベートプレビューとしてサポートするようになりました。この機能により、Cloud Volumes ONTAP が Microsoft の機密 Azure 環境に拡張され、政府機関および防衛関連のお客様が国家安全保障のワークロードをサポートするためのデータ管理、保護、およびディザスタリカバリに ONTAP を活用できるようになります。参加をご希望の場合は、NetApp のアカウント担当チームにお問い合わせください。</block>
   <block id="9a4d5529d16b869118217275b6da762d" category="paragraph">詳細については、Azure のドキュメントを参照してください。</block>
@@ -163,10 +153,6 @@
   <block id="921187f214ef75f0b99f59d69af64c46" category="paragraph">*日次バックアップデータ転送レポート*：NetApp Backup and Recovery for Volumes の「レポート」タブに日次バックアップデータ転送レポートが追加されました。これにより、環境全体における日々のバックアップおよびレプリケーションのデータ転送状況を把握できます。アカウント全体または選択したストレージシステムについてレポートを生成し、日付範囲と保護タイプでフィルタリングして、結果をCSV形式でダウンロードできます。</block>
   <block id="8efecd04b299fc5bba0c5bb50d5d5be9" category="inline-link">NetApp Backup and Recoveryを使用したONTAPボリューム保護について説明します</block>
   <block id="6ca40fed8a7133003ac7b662160a7e13" category="paragraph">ONTAP ボリュームワークロードの保護の詳細については、<block ref="2a59f28eae334d4c500755e30c1cf84e" category="inline-link-rx"></block>を参照してください。</block>
-  <block id="432e57b4ac6417575095631e36c4ad84" category="doc">StorageGRID 12.1のサポート</block>
-  <block id="b6d09872582b8745a9b3f149504d2383" category="paragraph">StorageGRID 12.1システムをNetApp Consoleから管理できるようになりました。</block>
-  <block id="fe21ed67c3641d5e2e10ba99109b6611" category="inline-link">NetApp Consoleの詳細ビューを使用してStorageGRIDを管理する方法について説明します</block>
-  <block id="4df6d59ec4dc722c05f0d3acec14b56c" category="paragraph"><block ref="e0100fd3222c3d2603aecd8b497b4e0b" category="inline-link-rx"></block>。</block>
   <block id="bc084b415a20851b8e676913db93fcd2" category="doc">NetApp Disaster RecoveryにおけるKubernetesサポートの一般提供（GA）が開始されました</block>
   <block id="9324db17e670e1369640c556f71a1423" category="paragraph">NetApp Disaster RecoveryにおけるKubernetesベースのワークロードのサポートが一般公開（GA）されました。Kubernetesベースのワークロードのサポートにより、OpenShift Virtualization環境を含む、Kubernetesクラスタ上で実行されているアプリケーションを保護できます。Disaster Recoveryは、Trident Protectで現在サポートされているすべてのバージョンのKubernetesをサポートしており、コンテナ化されたアプリケーションのシームレスな統合と堅牢な災害復旧機能を実現します。</block>
   <block id="082f6fbdb4843c5f374a215502f493b9" category="inline-link-macro">NetApp Disaster Recoveryに関するKubernetesの要件</block>
@@ -639,7 +625,6 @@
   <block id="335272593837dc282e2df95a4a0177c6" category="list-text">*選択テーブルの改善*：選択テーブルに一度に表示する行と列の数が増えました。リストア画面では、洗練された間隔とパンくずリストが使用されているため、ワークフローのどの段階にいるのかが一目でわかります。</block>
   <block id="f0e5c0e1059e3a13f23bf2b09cc506f2" category="list-text">*ステップバイステップのナビゲーション*：*次へ*ボタンと*続行*ボタンの機能が改善され、誤って次の主要なステップに進んでしまうことがなくなりました。*前へ*ボタンをクリックすると、最後に完了した画面に戻り、以前の選択内容が保持されるため、手順を最初からやり直す必要はありません。</block>
   <block id="e32f3db58cd6a52e42519a253337192b" category="list-text">*ソースボリュームを選択する際の詳細情報*：ボリュームリストに、ボリュームタイプ、ボリュームスタイル、SnapLockタイプ、既存の保護、および保護の健常性が表示されるようになりました。「既存の保護」列は幅が広くなっているので、すべての保護インジケーター（スナップショット、レプリケーション、バックアップ）を確認できます。</block>
-  <block id="da6b444d508815a1ee28ad87ca1663f9" category="list-text">*Azure 中国リージョンでホストされているボリュームの保護のサポート*：Azure 中国（21Vianet）の Azure Blob ストレージに ONTAP ボリュームをバックアップできるようになりました。このサポートは、Cloud Volumes ONTAP とオンプレミス ONTAP システムの両方に適用されます。商用 Azure および Azure Government リージョンに変更はありません。</block>
   <block id="915ff3f4971afffdc671ac4bb1e52630" category="section-title">2026年11月23日</block>
   <block id="5a910ff91567ebb4e0ae85635837c5a8" category="doc">Azureにおけるデンマーク東部リージョンおよびインド南部中央リージョンのサポート</block>
   <block id="b9433802e6e744b5cc84b87da127cf0e" category="paragraph">Azureのデンマーク東部（denmarkeast）およびインド南中部（indiasouthcentral）リージョンで、Cloud Volumes ONTAP 9.12.1 GA以降をデプロイできるようになりました。以下のデプロイタイプがサポートされています：</block>
@@ -706,4 +691,5 @@
   <block id="31e995fabcf8533b601702a3403d2a1c" category="section-title">右パネルからシステムを管理する</block>
   <block id="ae836161166cd65fe60409dc6cb172a7" category="paragraph">Google Cloud NetApp Volumesシステムの右側のパネルでは、ボリュームを表示し、NetApp Consoleからシステムにアクセスできます。</block>
   <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">2026年11月26日</block>
+  <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*Azure China North 3リージョンでホストされているボリュームの保護のサポート*：Azure China North 3リージョン（21Vianet）のAzure BlobストレージにONTAPボリュームをバックアップできるようになりました。このサポートは、Cloud Volumes ONTAPシステムとオンプレミスONTAPシステムの両方に適用されます。商用AzureおよびAzure Governmentリージョンに変更はありません。</block>
 </blocks>
