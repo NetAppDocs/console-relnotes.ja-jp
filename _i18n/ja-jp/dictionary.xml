@@ -713,4 +713,10 @@
   <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">今回のリリースでは、NetApp Backup and RecoveryでKubernetesワークロード向けに以下の機能強化が導入されました：</block>
   <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*エアギャップされたリソースのGAサポート*：NetApp Backup and RecoveryをNetApp Consoleのローカル環境で実行している場合、エアギャップされたKubernetesリソースを検出、保護、復元できます。この機能はプレビュー版ではなくなり、今回のリリースで一般提供が開始されました。</block>
   <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026年12月1日</block>
+  <block id="eee7a138fe486c746b8a9421d0174abe" category="doc">NetApp Console ローカルサポート</block>
+  <block id="adf610fb78d8199f9d7378a45430b055" category="paragraph">NetApp ConsoleローカルでNetApp Disaster Recoveryがサポートされるようになりました。NetApp Consoleローカルはお客様自身のインフラストラクチャ内で実行されるため、お客様のチームがデプロイ、接続、および日常的な運用を管理できます。</block>
+  <block id="a08e1772db6b0ffd119a11de453463ad" category="paragraph">NetApp Consoleローカルを使用すると、Consoleエージェントを展開することなく、オンプレミスからオンプレミスへのディザスタリカバリを実行できます。</block>
+  <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">NetApp Console をローカルにインストール</block>
+  <block id="8046030f8008aef6c34bd885054082ba" category="inline-link-macro">災害復旧について学ぶ</block>
+  <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">NetApp Consoleローカルの使用を開始するには、<block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>を参照してください。Disaster Recovery固有の要件については、<block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>を参照してください。</block>
 </blocks>

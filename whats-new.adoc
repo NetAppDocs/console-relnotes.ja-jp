@@ -71,6 +71,21 @@ Kubernetesワークロードの保護の詳細については、 https://docs.ne
 
 
 
+[[disaster-recovery]]
+=== ディザスタ リカバリ
+
+
+
+==== NetApp Console ローカルサポート
+
+NetApp ConsoleローカルでNetApp Disaster Recoveryがサポートされるようになりました。NetApp Consoleローカルはお客様自身のインフラストラクチャ内で実行されるため、お客様のチームがデプロイ、接続、および日常的な運用を管理できます。
+
+NetApp Consoleローカルを使用すると、Consoleエージェントを展開することなく、オンプレミスからオンプレミスへのディザスタリカバリを実行できます。
+
+NetApp Consoleローカルの使用を開始するには、link:https://docs.netapp.com/us-en/console-local/task-install-agent-on-prem-ova.html["NetApp Console をローカルにインストール"^]を参照してください。Disaster Recovery固有の要件については、link:https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-intro.html["災害復旧について学ぶ"^]を参照してください。
+
+
+
 [[30-november-2026]]
 == 2026年11月30日
 
