@@ -721,4 +721,27 @@
   <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">一般提供（GA）でサポートされるOracle Databaseワークロード</block>
   <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Databaseワークロードのサポートはプレビュー状態ではなくなり、NetApp Backup and Recoveryで一般提供（GA）されるようになりました。</block>
   <block id="a9774b702d96b0f62f2adc957df15d01" category="paragraph">仮想マシン機能は、2027年1月にDigital Advisorで非推奨になります。</block>
+  <block id="04556c74f7c9223762decef63608883b" category="paragraph">Workload Factoryに、Well-Architectedダッシュボードの以下の機能強化が追加されました。</block>
+  <block id="5f925015e75fbb7dfa6778590f6c2651" category="section-title">ウェルアーキテクチャ分析におけるSAP HANAワークロードに関する新たな推奨事項</block>
+  <block id="b66bbfdd4fd7623cce53abe60540ab2d" category="paragraph">Workload Factory は、FSx for ONTAP ファイルシステムの Well-Architected 分析に、以下の SAP HANA 構成を含めるようになりました：</block>
+  <block id="a9dadee45008213cf46f2ae95986bc53" category="list-text">*SAP HANAのランサムウェア対策*：SAP HANAのデータおよびログボリュームでNetAppのAIによる自律型ランサムウェア対策（ARP/AI）を無効にし、SnapCenterの改ざん防止スナップショットで保護することを推奨します。</block>
+  <block id="6ce582d8626348b1afa470ace6bc913e" category="list-text">*単一可用性ゾーン展開*：SAP HANAのデータおよびログボリュームを単一AZファイルシステムに配置することを推奨します。</block>
+  <block id="ca2a819177ef3610833633b5c443a33b" category="list-text">*SAP HANA専用のストレージVM*：SAP HANA専用のストレージVMの使用を推奨します。</block>
+  <block id="192cf1f946aed764b0857ea164462db6" category="list-text">*データボリュームとログボリューム用にストレージVMを分ける*：SAP HANAのデータボリュームとログボリュームは、別々のストレージVMから提供することを推奨します。</block>
+  <block id="6942f5deb33a61e29122849499927a3d" category="list-text">*専用ボリューム*：SAP HANAのデータ、ログ、および共有ボリュームを別々に使用することをお勧めします。</block>
+  <block id="30e741198e4627f443dcd17c2f527c4d" category="list-text">*ボリュームスタイル*：SAP HANAのデータ、ログ、および共有ボリュームには、FlexVolボリュームを推奨します。</block>
+  <block id="d875632931b9181d397027c5144052d9" category="list-text">*NFS TCP 最大転送サイズ*：SAP HANA を提供するストレージ VM では、NFS TCP 最大転送サイズを 262144 に設定することをお勧めします。</block>
+  <block id="49eae458882854ffbf45ad02f095857f" category="list-text">*サブネットの配置*：SAP HANA を実行する EC2 インスタンスは、SAP HANA ボリュームを保持するファイルシステムと同じサブネットにデプロイすることをお勧めします。</block>
+  <block id="5487556f3fbe61724ff97f80026ed8e5" category="list-text">*アプリケーション整合性スナップショット*：SAP HANAデータボリュームを、SAP HANA用SnapCenterプラグインまたはSAP HANAデータスナップショットで保護することを推奨します。</block>
+  <block id="00a8ca917beb03526b07434f6c0fb254" category="list-text">*コールドデータ階層化*：アクティブなデータベースデータがハイパフォーマンスストレージに保持されるように、SAP HANAのデータ、ログ、および共有ボリュームには「なし」の階層化ポリシーを推奨します。</block>
+  <block id="ca101be566f8341257f265f448aad86e" category="section-title">優れたアーキテクチャ分析におけるKubernetesワークロードに関する新たな推奨事項</block>
+  <block id="658fe045b0eab317fea6ceeedf1139cf" category="paragraph">Workload Factoryは、FSx for ONTAPファイルシステムの適切なアーキテクチャ分析に以下のKubernetes構成を含めるようになりました：</block>
+  <block id="47d669050bd59ccea09fc812a18f329c" category="list-text">*スナップショットの有効期限*：Kubernetesとストレージの同期を維持するために、KubernetesでVolumeSnapshotを削除することを推奨します。</block>
+  <block id="2c5a57c478ee9a3897628f46d27e8a50" category="list-text">*非アクティブなNASボリューム*および*非アクティブなブロックデバイス*：データを容量プール層にアーカイブするか、Kubernetesの永続ボリュームを削除することを推奨します。</block>
+  <block id="c2723574b7b24efce94ae55a9ff04b0b" category="list-text">*Kubernetes永続ボリュームにはTridentを使用する*：Kubernetesがボリュームのライフサイクル全体を管理できるように、NetApp Tridentを使用してKubernetes永続ボリュームをプロビジョニングすることを推奨します。</block>
+  <block id="73d86c57454e8b8e4b09057f5ad3e330" category="list-text">*Tridentプロビジョニングモデル*：大規模なKubernetes環境にはTrident NAS Economyプロビジョニングを使用することを推奨します。</block>
+  <block id="6e03059b15eab2e3b00b1152cf9c68c3" category="list-text">*ボリューム数*：ファイルシステムがボリューム制限に達する前にボリューム数を減らすことを推奨します。そうすることで、Kubernetes は制限に達したあとに新しい永続ボリュームを作成できます。</block>
+  <block id="6ce18c9c7aa181cdb8b92986f3958778" category="list-text">*ボリューム容量のヘッドルーム*：Kubernetes永続ボリュームのバックエンドとなるボリュームについては、ボリュームのサイズを変更するのではなく、永続ボリューム要求を拡張するか、Tridentの_Autogrow Policy_を使用することを推奨します。80%のしきい値は変更されていません。</block>
+  <block id="694bde8531b34682aa88439be5164604" category="inline-link-macro">FSx for ONTAP ファイルシステムのベストプラクティス推奨事項の詳細をご確認ください。</block>
+  <block id="647d1ef885ade2905f5e42571df8543c" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block>=== Google Cloud NetApp Volumesの機能強化</block>
 </blocks>
