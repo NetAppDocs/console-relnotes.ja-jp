@@ -192,7 +192,6 @@
   <block id="c1c74cf0737facb2879b7e9d70e13707" category="cell"><block ref="f887ca45067fd52c2ee2854f67f70a25" category="inline-link-rx"></block>に移動します。</block>
   <block id="1e464951e7ffdbf5ba8f20ee5038f44f" category="section-title">2026年9月17日</block>
   <block id="9bb8a5cf038a4165b497e11d9718970b" category="cell">5.6.2（2026年8月31日）</block>
-  <block id="947172fbf1812b374d2eb98557cca1c0" category="paragraph">仮想マシン機能は、Digital Advisor において2026年10月に廃止される予定です。</block>
   <block id="b97fde06b7b518f77d6af8b950fd42b8" category="doc">プライベートモード展開における容量ベースライセンスのサポート</block>
   <block id="e7407e69cea5642ae9e0cd7198fe3213" category="paragraph">AWS、Azure、およびGoogle Cloudで、容量ベースのライセンスを使用したプライベートモードのCloud Volumes ONTAPシステムをデプロイできるようになりました。</block>
   <block id="5ac8ab42faf3d93a6c3b6ad39ea1d0cf" category="paragraph">NetApp は、プライベートモードにおける容量ベースのライセンスについて、Essentials パッケージのみをサポートします。容量ベースの BYOL（Bring-Your-Own License）Essentials パッケージを NetApp から購入し、デプロイ時にシステムに割り当ててください。最初の500 GiBの消費容量は、ライセンス料金の対象外です。ワークロードの要件が増大するにつれて、追加のパッケージを購入することができます。</block>
@@ -721,4 +720,5 @@
   <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">NetApp Consoleローカルの使用を開始するには、<block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>を参照してください。Disaster Recovery固有の要件については、<block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>を参照してください。</block>
   <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">一般提供（GA）でサポートされるOracle Databaseワークロード</block>
   <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Databaseワークロードのサポートはプレビュー状態ではなくなり、NetApp Backup and Recoveryで一般提供（GA）されるようになりました。</block>
+  <block id="a9774b702d96b0f62f2adc957df15d01" category="paragraph">仮想マシン機能は、2027年1月にDigital Advisorで非推奨になります。</block>
 </blocks>
